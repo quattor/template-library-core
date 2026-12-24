@@ -13,19 +13,19 @@
 
 # 
 # #
-# afsclt, 26.2.0, 1, Thu Apr 02 2026
+# afsclt, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/afsclt/config;
 
 include 'components/afsclt/schema';
 
-"/software/packages" = pkg_repl("ncm-afsclt", "26.2.0-1", "noarch");
+"/software/packages" = pkg_repl("ncm-afsclt", "26.12.0-rc1_1", "noarch");
 
 # Set prefix to root of component configuration.
 prefix '/software/components/afsclt';
 
-'version' = '26.2.0';
+'version' = '26.12.0';
 'active' ?= true;
 'dispatch' ?= true;
 'dependencies/pre' ?= list("spma");

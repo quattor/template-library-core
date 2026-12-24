@@ -11,7 +11,7 @@
 
 # 
 # #
-# opennebula, 26.2.0, 1, Thu Apr 02 2026
+# opennebula, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/opennebula/config;
@@ -25,10 +25,10 @@ bind '/software/components/opennebula' = component_opennebula;
 prefix '/software/components/opennebula';
 'active' ?= true;
 'dispatch' ?= true;
-'version' ?= '26.2.0';
+'version' ?= '26.12.0';
 'dependencies/pre' ?= list('spma', 'accounts', 'sudo', 'useraccess');
 
 # Package to install
-"/software/packages" = pkg_repl("ncm-opennebula", "26.2.0-1", "noarch");
+"/software/packages" = pkg_repl("ncm-opennebula", "26.12.0-rc1_1", "noarch");
 
 include 'components/opennebula/sudo';

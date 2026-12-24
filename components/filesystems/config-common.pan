@@ -11,7 +11,7 @@
 
 # 
 # #
-# filesystems, 26.2.0, 1, Thu Apr 02 2026
+# filesystems, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/filesystems/config-common;
@@ -21,7 +21,7 @@ include 'components/filesystems/schema';
 # Set prefix to root of component configuration.
 prefix '/software/components/filesystems';
 
-#'version' = '26.2.0';
+#'version' = '26.12.0-rc1';
 #'package' = 'NCM::Component';
 
 'active' ?= true;

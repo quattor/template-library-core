@@ -11,7 +11,7 @@
 
 # 
 # #
-# chkconfig, 26.2.0, 1, Thu Apr 02 2026
+# chkconfig, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/chkconfig/config;
@@ -27,4 +27,4 @@ prefix '/software/components/chkconfig';
 'dependencies/pre' ?= list("spma");
 
 # Package to install
-"/software/packages" = pkg_repl("ncm-chkconfig", "26.2.0-1", "noarch");
+"/software/packages" = pkg_repl("ncm-chkconfig", "26.12.0-rc1_1", "noarch");

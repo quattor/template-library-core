@@ -17,12 +17,12 @@ include 'components/ofed/schema';
 
 bind '/software/components/ofed' = ofed_component;
 
-'/software/packages' = pkg_repl('ncm-ofed', '26.2.0-1', 'noarch');
+'/software/packages' = pkg_repl('ncm-ofed', '26.12.0-rc1_1', 'noarch');
 
 include if_exists('components/ofed/site-config');
 
 prefix '/software/components/ofed';
 'active' ?= true;
 'dispatch' ?= true;
-'version' ?= '26.2.0';
+'version' ?= '26.12.0';
 'dependencies/pre' ?= list('spma');

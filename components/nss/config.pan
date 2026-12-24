@@ -11,7 +11,7 @@
 
 # 
 # #
-# nss, 26.2.0, 1, Thu Apr 02 2026
+# nss, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 ################################################################################
@@ -25,10 +25,10 @@ include 'components/nss/schema';
 include 'pan/functions';
 
 # Package to install.
-"/software/packages" = pkg_repl("ncm-nss", "26.2.0-1", "noarch");
+"/software/packages" = pkg_repl("ncm-nss", "26.12.0-rc1_1", "noarch");
 
 # standard component settings
 prefix '/software/components/nss';
 'active' ?= true;
 'dispatch' ?= true;
-'version' = "26.2.0";
+'version' = "26.12.0";

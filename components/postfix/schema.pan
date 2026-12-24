@@ -11,7 +11,7 @@
 
 # 
 # #
-# postfix, 26.2.0, 1, Thu Apr 02 2026
+# postfix, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 declaration template components/postfix/schema;
@@ -504,6 +504,7 @@ type postfix_main = {
     "smtpd_history_flush_threshold" ? long
     "smtpd_junk_command_limit" ? long
     "smtpd_milters" ? string
+    "smtpd_milter_maps" ? postfix_lookup
     "smtpd_noop_commands" ? string
     "smtpd_null_access_lookup_key" ? string
     "smtpd_peername_lookup" ? boolean

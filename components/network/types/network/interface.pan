@@ -111,6 +111,8 @@ type network_interface_type = choice(
     network interface
 }
 type network_interface = {
+    @{Set to true to skip managing this interface. Defaults to false.}
+    "ignore" ? boolean
     "ip" ? type_ip
     "gateway" ? type_ip
     "netmask" ? type_ip
@@ -174,6 +176,7 @@ type network_interface = {
     "ipv6addr_secondaries" ? type_network_name[]
     "ipv6init" ? boolean
 
+    include network_interface_backend_specific
     include network_interface_ethtool
     include network_interface_ovs
     include network_interface_tunnel

@@ -11,7 +11,7 @@
 
 # 
 # #
-# sysconfig, 26.2.0, 1, Thu Apr 02 2026
+# sysconfig, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/sysconfig/config;

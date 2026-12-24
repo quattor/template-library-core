@@ -20,12 +20,12 @@ include 'components/ntpd/schema';
 
 bind '/software/components/ntpd' = ntpd_component;
 
-'/software/packages' = pkg_repl('ncm-ntpd', '26.2.0-1', 'noarch');
+'/software/packages' = pkg_repl('ncm-ntpd', '26.12.0-rc1_1', 'noarch');
 
 include if_exists('components/ntpd/site-config');
 
 prefix '/software/components/ntpd';
 'active' ?= true;
 'dispatch' ?= true;
-'version' ?= '26.2.0';
+'version' ?= '26.12.0';
 'dependencies/pre' ?= list('spma');

@@ -11,7 +11,7 @@
 
 # 
 # #
-# puppet, 26.2.0, 1, Thu Apr 02 2026
+# puppet, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/puppet/config-rpm;
@@ -20,5 +20,5 @@ unique template components/puppet/config-rpm;
 prefix '/software/components/puppet';
 
 # Install Quattor configuration module via RPM package.
-'/software/packages' = pkg_repl('ncm-puppet', '26.2.0-1', 'noarch');
+'/software/packages' = pkg_repl('ncm-puppet', '26.12.0-rc1_1', 'noarch');
 'dependencies/pre' ?= list('spma');

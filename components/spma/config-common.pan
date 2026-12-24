@@ -14,7 +14,7 @@
 #
 
 # #
-# spma, 26.2.0, 1, Thu Apr 02 2026
+# spma, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/spma/config-common;
@@ -22,7 +22,7 @@ unique template components/spma/config-common;
 # Set prefix to root of component configuration.
 prefix '/software/components/spma';
 
-#'version' = '26.2.0';
+#'version' = '26.12.0-rc1';
 #'package' = 'NCM::Component';
 
 'run' ?= "yes";

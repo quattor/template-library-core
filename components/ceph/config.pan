@@ -11,7 +11,7 @@
 
 # 
 # #
-# ceph, 26.2.0, 1, Thu Apr 02 2026
+# ceph, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/ceph/config;
@@ -23,11 +23,11 @@ include format('components/ceph/%s/schema', CEPH_SCHEMA_VERSION);
 
 prefix '/software/components/ceph';
 
-'version' = '26.2.0';
+'version' = '26.12.0';
 'active' ?= true;
 'dispatch' ?= true;
 
-'/software/packages' = pkg_repl('ncm-ceph', '26.2.0-1', 'noarch');
+'/software/packages' = pkg_repl('ncm-ceph', '26.12.0-rc1_1', 'noarch');
 'dependencies/pre' ?= list('spma', 'accounts', 'sudo', 'useraccess');
 
 bind '/software/components/ceph' = ceph_component;

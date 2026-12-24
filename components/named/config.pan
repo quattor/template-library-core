@@ -12,7 +12,7 @@
 
 # 
 # #
-# named, 26.2.0, 1, Thu Apr 02 2026
+# named, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/named/config;
@@ -20,12 +20,12 @@ unique template components/named/config;
 include 'components/named/schema';
 
 # Package to install
-"/software/packages" = pkg_repl("ncm-named", "26.2.0-1", "noarch");
+"/software/packages" = pkg_repl("ncm-named", "26.12.0-rc1_1", "noarch");
 
 # Set prefix to root of component configuration.
 prefix '/software/components/named';
 
-'version' ?= '26.2.0';
+'version' ?= '26.12.0';
 'active' ?= true;
 'dispatch' ?= true;
 'dependencies/pre' ?= append('spma');

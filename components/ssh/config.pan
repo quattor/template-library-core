@@ -11,17 +11,17 @@
 
 # 
 # #
-# ssh, 26.2.0, 1, Thu Apr 02 2026
+# ssh, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/ssh/config;
 
 include 'components/ssh/schema';
 
-"/software/packages" = pkg_repl("ncm-ssh", "26.2.0-1", "noarch");
+"/software/packages" = pkg_repl("ncm-ssh", "26.12.0-rc1_1", "noarch");
 
 prefix '/software/components/ssh';
 'dependencies/pre' ?= list("spma");
 'active' ?= true;
 'dispatch' ?= true;
-'version' ?= '26.2.0';
+'version' ?= '26.12.0';

@@ -11,7 +11,7 @@
 
 # 
 # #
-# dirperm, 26.2.0, 1, Thu Apr 02 2026
+# dirperm, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/dirperm/config;
@@ -19,12 +19,12 @@ unique template components/dirperm/config;
 include "components/dirperm/schema";
 
 # Package to install
-"/software/packages" = pkg_repl("ncm-dirperm", "26.2.0-1", "noarch");
+"/software/packages" = pkg_repl("ncm-dirperm", "26.12.0-rc1_1", "noarch");
 
 prefix '/software/components/dirperm';
 
 'dependencies/pre' ?= list('spma');
 'register_change' ?= list('/system/filesystems');
-'version' = '26.2.0';
+'version' = '26.12.0';
 'active' ?= true;
 'dispatch' ?= true;

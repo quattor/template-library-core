@@ -14,7 +14,7 @@
 #
 
 # #
-# ganglia, 26.2.0, 1, Thu Apr 02 2026
+# ganglia, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 unique template components/ganglia/config-common;
@@ -24,7 +24,7 @@ include 'components/ganglia/schema';
 # Set prefix to root of component configuration.
 prefix '/software/components/ganglia';
 
-#'version' = '26.2.0-1';
+#'version' = '26.12.0-rc1_1';
 'package' = 'NCM::Component';
 
 'active' ?= true;
