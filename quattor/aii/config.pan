@@ -16,7 +16,7 @@
 #
 
 # #
-# server, 26.2.0, 1, Thu Apr 02 2026
+# server, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 #
 # This file is the standard aii configuration. It only performs some

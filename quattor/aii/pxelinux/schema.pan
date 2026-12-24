@@ -14,7 +14,7 @@
 #
 
 # #
-# pxelinux, 26.2.0, 1, Thu Apr 02 2026
+# pxelinux, 26.12.0-rc1, rc1_1, Thu Dec 24 2026
 #
 
 declaration template quattor/aii/pxelinux/schema;
